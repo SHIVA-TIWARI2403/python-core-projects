@@ -13,7 +13,7 @@ A curated collection of beginner-to-intermediate Python utilities, graphical ani
 | :--- | :--- | :--- |
 | **🧮 Terminal Calculator** | [`calculator.py`](calculator.py) | Full-featured console arithmetic calculator supporting addition, subtraction, multiplication, division, and exponents. |
 | **📅 Monthly Calendar Viewer** | [`calendar_app.py`](calendar_app.py) | Dynamic calendar generator using Python's standard `calendar` library. |
-| **🔐 Advanced Password Checker** | [`password_strength_checker.py`](password_strength_checker.py) | Evaluates password complexity (length, uppercase, lowercase, numbers, and special characters) with real-time security feedback. |
+| **🔐 Advanced Password Checker** | [`password_strength_checker.py`](password_strength_checker.py) | Evaluates password complexity, calculates bit entropy & 0-100 strength score, gives actionable tips, and generates secure random passwords using Python's `secrets` module. |
 | **🔑 Basic Password Validator** | [`simple_password_checker.py`](simple_password_checker.py) | Fast conditional password length and structure evaluator. |
 | **💖 Turtle Heart Animation** | [`turtle_heart_animation.py`](turtle_heart_animation.py) | Mathematical heart curve rendering using Python's `turtle` graphics library. |
 | **✨ Advanced Turtle Heart** | [`turtle_special_heart.py`](turtle_special_heart.py) | Dual-loop procedural geometric heart shape visualizer. |
@@ -35,6 +35,11 @@ A curated collection of beginner-to-intermediate Python utilities, graphical ani
    python calculator.py
    python tic_tac_toe_cli.py
    python turtle_heart_animation.py
+   ```
+
+3. Run unit tests:
+   ```bash
+   python -m unittest discover -v
    ```
 
 ---
